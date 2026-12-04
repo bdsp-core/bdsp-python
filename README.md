@@ -72,6 +72,13 @@ Signals are written as int16 with a calibration that reproduces every Zarr
 sample exactly. The [H5 export guide](https://github.com/bdsp-core/bdsp-python/blob/main/docs/bids-zarr/H5_EXPORT.md)
 lists what the split format does not carry.
 
+## The bdsp.io website API and the `bdsp` command
+
+The package also includes a client for the bdsp.io API (`bdsp.web`) and the `bdsp` command: `bdsp login`
+(with a personal token from Settings → API on bdsp.io), `bdsp ls` (the releases you can read), `bdsp files`,
+`bdsp where` (where a release's data are, with an `aws s3 ls` line for S3) and `bdsp get`. It uses only Python's
+standard library. See [docs/bdsp-io-client.md](docs/bdsp-io-client.md).
+
 ## Further help
 
 The [getting started guide](https://github.com/bdsp-core/bdsp-python/blob/main/docs/README.md) covers signals, annotations, features,

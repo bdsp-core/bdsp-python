@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "bdsp"
-version = "0.5.0"
-description = "Python reader for standardized BDSP sleep/PSG Zarr recordings, with a local H5 writer."
+version = "0.6.0"
+description = "Python reader for standardized BDSP sleep/PSG Zarr recordings, with a local H5 writer, and the bdsp.io API client and command-line tool."
 readme = "README.md"
 requires-python = ">=3.11"
 license = "Apache-2.0"
@@ -43,6 +43,8 @@ validation = [
 
 [project.scripts]
 bdsp-zarr-to-h5 = "bdsp.zarr_to_h5:main"
+# the bdsp.io website API client (bdsp.web): bdsp login / me / ls / files / where / get
+bdsp = "bdsp.web.cli:main"
 
 [project.urls]
 Homepage = "https://bdsp.io/"
